@@ -1,1 +1,1 @@
-Welcome to the SEC110CyberSecurityFundamentals wiki!
+Welcome to the NET 150 wiki!
