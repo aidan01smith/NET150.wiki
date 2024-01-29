@@ -13,12 +13,12 @@ Things to Consider
 
 How do you deploy workstations and switches in Packet Tracer?
 
-- I was able to deploy workstations and switches by 
+- I was able to deploy workstations and switches by using the device-type selection box and selecting which devices or workstations I needed to use. 
 
 How do you connect these devices with cables?
 
-- You connect these devices with cables by
+- You connect these devices with cables by utilizing the 'connections' tab in the device-type selection box located at the bottom of the application window and dragging the cables onto the diagram. 
 
 How do you access the command-line terminal on a Packet Tracer PC?
 
-- You can access the command-line terminal by 
+- You can access the command-line terminal by simply clicking on the preferred workstation and navigating to the 'desktop' window and selecting the 'command prompt' option. 
