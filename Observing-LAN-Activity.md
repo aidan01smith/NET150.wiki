@@ -33,7 +33,7 @@ What is Wireshark and how to use it.
 - Wireshark is a software packet analyzer that is used by initializing protocols using the built in tools that capture the packets being broadcasted on a network. 
 
 
-How to find a protocol in Whireshark.
+How to find a protocol in Wireshark.
 
 - You can find a protocol in wireshark by using the search bar at the top of the window and typing in the protocol you are looking for. 
 
