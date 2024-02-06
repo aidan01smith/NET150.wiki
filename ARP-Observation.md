@@ -6,13 +6,19 @@ We were tasked to observe ARP (Address Resolution Protocol) operations using Wir
 Tool(s) Used
 -
 
-commands:
+commands in windows:
 ```
 arp -d
 #clears the arp cache#
 
 ping
 #pings an ip on a network#
+```
+
+command in linux:
+```
+ip -s -s neigh flush all
+#This command will dump the arp cache in linux
 ```
 
 How to dump your arp cache in linux
