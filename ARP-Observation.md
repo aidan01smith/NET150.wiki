@@ -18,8 +18,8 @@ ping
 command in linux:
 ```
 ip -s -s neigh flush all
-#This command will dump the arp cache in linux
-```
+#will dump the arp cache in linux#
 
-How to dump your arp cache in linux
-- 
+arp -d 192.168.1.1
+#clears arp cache using arp command#
+```
